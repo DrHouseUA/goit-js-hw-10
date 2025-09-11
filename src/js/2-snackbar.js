@@ -1,5 +1,7 @@
 import iziToast from 'izitoast';
 import 'izitoast/dist/css/iziToast.min.css';
+import '../css/snackbar.css';
+1;
 
 const form = document.querySelector('.form');
 
